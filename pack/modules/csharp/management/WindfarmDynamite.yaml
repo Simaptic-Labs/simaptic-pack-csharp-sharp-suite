@@ -117,8 +117,7 @@ csharp:
       CompatibleDotNetVersions:
         - Net40
         - Net45
-      ReferenceAssemblies:
-        - System.Drawing.dll
+      ReferenceAssemblies: []
       EmbeddedResources: []
   ReferenceAssemblies: []
   EmbeddedResources: []

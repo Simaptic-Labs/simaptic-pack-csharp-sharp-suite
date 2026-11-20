@@ -1,10 +1,10 @@
 # Upstream provenance for vendored C# library source under pack/module_source/csharp/.
 # All four tools come from one repo (FuzzySecurity/Sharp-Suite), pinned here to the
 # same commit with different subfolder `path:` values. Each entry's `differs` list
-# records any files changed from the upstream copy, `added` lists files that are
-# new (not present upstream), and `excluded` lists upstream files not vendored
-# (binaries, build output, NuGet caches that the engine cannot consume — the
-# compiler reads only *.cs from a library).
+# records any files changed from the upstream copy (including files added by the
+# pack that do not exist upstream), and `excluded` lists upstream files not
+# vendored (binaries, build output, NuGet caches that the engine cannot consume —
+# the compiler reads only *.cs from a library).
 
 sources:
   SwampThing:
@@ -50,9 +50,8 @@ sources:
     license: BSD-3-Clause
     repo: https://github.com/FuzzySecurity/Sharp-Suite
     differs:
-      - DesertNut/DesertNut.csproj
-    added:
       - DesertNut/ColorfulShim.cs
+      - DesertNut/DesertNut.csproj
     excluded: []
   WindfarmDynamite:
     author: Ruben Boonen (FuzzySecurity)
@@ -61,7 +60,6 @@ sources:
     license: BSD-3-Clause
     repo: https://github.com/FuzzySecurity/Sharp-Suite
     differs:
-      - WindfarmDynamite/WindfarmDynamite.csproj
-    added:
       - WindfarmDynamite/ColorfulShim.cs
+      - WindfarmDynamite/WindfarmDynamite.csproj
     excluded: []
