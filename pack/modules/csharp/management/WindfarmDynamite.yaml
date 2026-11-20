@@ -20,7 +20,7 @@ techniques: [T1055]
 background: true
 output_extension: ''
 needs_admin: false
-opsec_safe: true
+opsec_safe: false
 language: csharp
 min_language_version: ''
 options:
@@ -63,7 +63,7 @@ csharp:
                 {
                     WNFarmDynamite_h.PrintBanner();
                     string mode = args.Length > 0 ? args[0].ToLowerInvariant() : "";
-                    if (mode == "list" || mode == "-l" || mode == "--listwnf")
+                    if (mode == "list")
                     {
                         string pidArg = args.Length > 1 ? args[1].Trim() : "";
                         if (string.IsNullOrEmpty(pidArg))
@@ -83,7 +83,7 @@ csharp:
                             }
                         }
                     }
-                    else if (mode == "inject" || mode == "-i" || mode == "--inject")
+                    else if (mode == "inject")
                     {
                         WindfarmDynamite.Program.WnfInjectSc();
                     }

@@ -16,7 +16,7 @@ techniques: [T1055.004]
 background: true
 output_extension: ''
 needs_admin: false
-opsec_safe: true
+opsec_safe: false
 language: csharp
 min_language_version: ''
 options:
@@ -79,10 +79,7 @@ csharp:
                         {
                             string shellcodePath = args[1];
                             bool clean = args.Length > 2
-                                && (args[2].Equals("true", StringComparison.OrdinalIgnoreCase)
-                                    || args[2] == "1"
-                                    || args[2].Equals("-c", StringComparison.OrdinalIgnoreCase)
-                                    || args[2].Equals("--Clean", StringComparison.OrdinalIgnoreCase));
+                                && args[2].Equals("true", StringComparison.OrdinalIgnoreCase);
 
                             if (BerlinDefence.PathIsFile(shellcodePath))
                             {

@@ -19,7 +19,7 @@ techniques: [T1055.011]
 background: true
 output_extension: ''
 needs_admin: false
-opsec_safe: true
+opsec_safe: false
 language: csharp
 min_language_version: ''
 options:
@@ -57,7 +57,7 @@ csharp:
                 {
                     DesertNut_h.PrintBanner();
                     string mode = args.Length > 0 ? args[0].ToLowerInvariant() : "";
-                    if (mode == "list" || mode == "-l" || mode == "--listsubclasswndprops")
+                    if (mode == "list")
                     {
                         List<DesertNut_h.WndPropStruc> result = DesertNut_h.EnumSubClassProps(true);
                         if (result.Count == 0)
@@ -65,7 +65,7 @@ csharp:
                             Console.WriteLine("[!] Unable to get Subclassed Window Properties..");
                         }
                     }
-                    else if (mode == "inject" || mode == "-i" || mode == "--inject")
+                    else if (mode == "inject")
                     {
                         DesertNut.Program.PROPPagate();
                     }
