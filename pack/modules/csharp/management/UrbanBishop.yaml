@@ -84,18 +84,14 @@ csharp:
                                     || args[2].Equals("-c", StringComparison.OrdinalIgnoreCase)
                                     || args[2].Equals("--Clean", StringComparison.OrdinalIgnoreCase));
 
-                            if (!BerlinDefence.PathIsFile(shellcodePath))
-                            {
-                                // PathIsFile prints its own error on failure
-                            }
-                            else
+                            if (BerlinDefence.PathIsFile(shellcodePath))
                             {
                                 BerlinDefence.PROC_VALIDATION pv = BerlinDefence.ValidateProc(procId);
                                 if (!pv.isvalid || pv.hProc == IntPtr.Zero)
                                 {
                                     Console.WriteLine(!pv.isvalid
-                                        ? "[!] Invalid PID specified (-i|--Inject).."
-                                        : "[!] Unable to aquire process handle (-i|--Inject)..");
+                                        ? "[!] Invalid ProcessID.."
+                                        : "[!] Unable to acquire process handle for ProcessID..");
                                 }
                                 else
                                 {

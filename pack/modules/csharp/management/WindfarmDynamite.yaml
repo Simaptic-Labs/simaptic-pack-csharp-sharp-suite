@@ -65,16 +65,17 @@ csharp:
                     string mode = args.Length > 0 ? args[0].ToLowerInvariant() : "";
                     if (mode == "list" || mode == "-l" || mode == "--listwnf")
                     {
-                        if (args.Length < 2)
+                        string pidArg = args.Length > 1 ? args[1].Trim() : "";
+                        if (string.IsNullOrEmpty(pidArg))
                         {
                             Console.WriteLine("[!] Missing PID value for list mode..");
                         }
                         else
                         {
                             uint procId;
-                            if (!uint.TryParse(args[1], out procId))
+                            if (!uint.TryParse(pidArg, out procId))
                             {
-                                Console.WriteLine("[!] Invalid PID: " + args[1]);
+                                Console.WriteLine("[!] Invalid PID: " + pidArg);
                             }
                             else
                             {

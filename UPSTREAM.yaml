@@ -14,7 +14,9 @@ sources:
     repo: https://github.com/FuzzySecurity/Sharp-Suite
     differs:
       - SwampThing/Program.cs
+      - SwampThing/SwampThing.csproj
     excluded:
+      - SwampThing/packages.config
       - SwampThing/obj/Debug/DesignTimeResolveAssemblyReferencesInput.cache
       - SwampThing/obj/Debug/TheThing.csprojAssemblyReference.cache
       - SwampThing/obj/Debug/TheThing.csproj.CoreCompileInputs.cache
