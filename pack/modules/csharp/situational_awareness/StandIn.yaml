@@ -146,5 +146,15 @@ csharp:
           Location: net40\
           Framework: Net40
       EmbeddedResources: []
+    - Name: CommandLineShim
+      Description: >-
+        Minimal shim for CommandLineParser v1.9.x — provides the OptionAttribute
+        and CommandLineParser.Default.ParseArguments() surface that StandIn uses.
+      Location: CommandLineShim\
+      Language: CSharp
+      CompatibleDotNetVersions:
+        - Net40
+      ReferenceAssemblies: []
+      EmbeddedResources: []
   ReferenceAssemblies: []
   EmbeddedResources: []
