@@ -63,3 +63,11 @@ sources:
       - WindfarmDynamite/ColorfulShim.cs
       - WindfarmDynamite/WindfarmDynamite.csproj
     excluded: []
+  StandIn:
+    author: Rasta Mouse / Ruben Boonen (FuzzySecurity)
+    commit: ff3df906be4f1b8ff04f92f68a877cd7a1bc7f6e
+    path: ''
+    license: none
+    repo: https://github.com/FuzzySecurity/StandIn
+    differs: []
+    excluded: []

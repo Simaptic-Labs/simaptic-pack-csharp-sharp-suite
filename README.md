@@ -26,4 +26,5 @@ Every vendored source under `pack/module_source/csharp/<tool>/` is pinned to an 
 | `pack/module_source/csharp/SwampThing` | [FuzzySecurity/Sharp-Suite](https://github.com/FuzzySecurity/Sharp-Suite) | [`1d1f0ab`](https://github.com/FuzzySecurity/Sharp-Suite/tree/1d1f0ab6d176083aa8ddd755766642667373a0f0) | BSD-3-Clause |
 | `pack/module_source/csharp/UrbanBishop` | [FuzzySecurity/Sharp-Suite](https://github.com/FuzzySecurity/Sharp-Suite) | [`1d1f0ab`](https://github.com/FuzzySecurity/Sharp-Suite/tree/1d1f0ab6d176083aa8ddd755766642667373a0f0) | BSD-3-Clause |
 | `pack/module_source/csharp/WindfarmDynamite` | [FuzzySecurity/Sharp-Suite](https://github.com/FuzzySecurity/Sharp-Suite) | [`1d1f0ab`](https://github.com/FuzzySecurity/Sharp-Suite/tree/1d1f0ab6d176083aa8ddd755766642667373a0f0) | BSD-3-Clause |
+| `pack/module_source/csharp/StandIn` | [FuzzySecurity/StandIn](https://github.com/FuzzySecurity/StandIn) | [`ff3df90`](https://github.com/FuzzySecurity/StandIn/tree/ff3df906be4f1b8ff04f92f68a877cd7a1bc7f6e) | none (see NOTICE) |
 <!-- sources:end -->

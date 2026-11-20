@@ -5,6 +5,14 @@ All notable changes to `empire-pack-csharp-sharp-suite` are documented here, in 
 [semver](https://semver.org): patch for a module fix, minor for a new module or
 option, major for a removed or renamed module or a removed option.
 
+## [Unreleased]
+
+### Added
+
+- `csharp_situational_awareness_standin`: StandIn — modern AD recon (RBCD,
+  Shadow Credentials verification, computer account creation, ACLs, trusts).
+  Closes https://github.com/BC-SECURITY/Empire-Sponsors/issues/1413
+
 ## [1.0.0]
 
 ### Added

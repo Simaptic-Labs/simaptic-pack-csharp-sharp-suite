@@ -1,0 +1,6 @@
+StandIn - AD recon tool
+Author: Rasta Mouse / FuzzySecurity (b33f)
+Upstream: https://github.com/FuzzySecurity/StandIn
+Commit: ff3df906be4f1b8ff04f92f68a877cd7a1bc7f6e
+License: No explicit LICENSE file in upstream; FuzzySecurity tools are
+conventionally BSD-3. Verify with upstream before redistribution.

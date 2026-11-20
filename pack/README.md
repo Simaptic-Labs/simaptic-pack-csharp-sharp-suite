@@ -8,3 +8,4 @@ FuzzySecurity Sharp-Suite C# modules
 - `csharp_management_swampthing`
 - `csharp_management_urbanbishop`
 - `csharp_management_windfarmdynamite`
+- `csharp_situational_awareness_standin`
