@@ -49,7 +49,8 @@ sources:
     path: DesertNut
     license: BSD-3-Clause
     repo: https://github.com/FuzzySecurity/Sharp-Suite
-    differs: []
+    differs:
+      - DesertNut/DesertNut.csproj
     added:
       - DesertNut/ColorfulShim.cs
     excluded: []
@@ -59,7 +60,8 @@ sources:
     path: WindfarmDynamite
     license: BSD-3-Clause
     repo: https://github.com/FuzzySecurity/Sharp-Suite
-    differs: []
+    differs:
+      - WindfarmDynamite/WindfarmDynamite.csproj
     added:
       - WindfarmDynamite/ColorfulShim.cs
     excluded: []
