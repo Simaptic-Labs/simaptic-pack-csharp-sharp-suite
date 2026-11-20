@@ -1,11 +1,3 @@
-# Upstream provenance for vendored C# library source under pack/module_source/csharp/.
-# All four tools come from one repo (FuzzySecurity/Sharp-Suite), pinned here to the
-# same commit with different subfolder `path:` values. Each entry's `differs` list
-# records any files changed from the upstream copy (including files added by the
-# pack that do not exist upstream), and `excluded` lists upstream files not
-# vendored (binaries, build output, NuGet caches that the engine cannot consume —
-# the compiler reads only *.cs from a library).
-
 sources:
   SwampThing:
     author: Ruben Boonen (FuzzySecurity)
@@ -14,27 +6,27 @@ sources:
     license: BSD-3-Clause
     repo: https://github.com/FuzzySecurity/Sharp-Suite
     differs:
-      - SwampThing/Program.cs
-      - SwampThing/SwampThing.csproj
+    - SwampThing/Program.cs
+    - SwampThing/SwampThing.csproj
     excluded:
-      - SwampThing/packages.config
-      - SwampThing/obj/Debug/DesignTimeResolveAssemblyReferencesInput.cache
-      - SwampThing/obj/Debug/TheThing.csprojAssemblyReference.cache
-      - SwampThing/obj/Debug/TheThing.csproj.CoreCompileInputs.cache
-      - SwampThing/obj/Release/DesignTimeResolveAssemblyReferencesInput.cache
-      - SwampThing/obj/Release/CoreCompileInputs.cache
-      - SwampThing/obj/Release/SwampThing.pdb
-      - SwampThing/obj/Release/SwampThing.exe
-      - SwampThing/obj/Release/SwampThing.csproj.CopyComplete
-      - SwampThing/obj/Release/SwampThing.csproj.CoreCompileInputs.cache
-      - SwampThing/obj/Release/TheThing.csproj.FileListAbsolute.txt
-      - SwampThing/obj/Release/SwampThing.csproj.FileListAbsolute.txt
-      - SwampThing/obj/Release/TheThing.csproj.CoreCompileInputs.cache
-      - SwampThing/packages/CommandLineParser.1.9.3.15/CommandLineParser.1.9.3.15.nupkg
-      - SwampThing/packages/CommandLineParser.1.9.3.15/.signature.p7s
-      - SwampThing/packages/CommandLineParser.1.9.3.15/readme.txt
-      - SwampThing/packages/CommandLineParser.1.9.3.15/lib/CommandLine.XML
-      - SwampThing/packages/CommandLineParser.1.9.3.15/lib/CommandLine.dll
+    - SwampThing/packages.config
+    - SwampThing/obj/Debug/DesignTimeResolveAssemblyReferencesInput.cache
+    - SwampThing/obj/Debug/TheThing.csprojAssemblyReference.cache
+    - SwampThing/obj/Debug/TheThing.csproj.CoreCompileInputs.cache
+    - SwampThing/obj/Release/DesignTimeResolveAssemblyReferencesInput.cache
+    - SwampThing/obj/Release/CoreCompileInputs.cache
+    - SwampThing/obj/Release/SwampThing.pdb
+    - SwampThing/obj/Release/SwampThing.exe
+    - SwampThing/obj/Release/SwampThing.csproj.CopyComplete
+    - SwampThing/obj/Release/SwampThing.csproj.CoreCompileInputs.cache
+    - SwampThing/obj/Release/TheThing.csproj.FileListAbsolute.txt
+    - SwampThing/obj/Release/SwampThing.csproj.FileListAbsolute.txt
+    - SwampThing/obj/Release/TheThing.csproj.CoreCompileInputs.cache
+    - SwampThing/packages/CommandLineParser.1.9.3.15/CommandLineParser.1.9.3.15.nupkg
+    - SwampThing/packages/CommandLineParser.1.9.3.15/.signature.p7s
+    - SwampThing/packages/CommandLineParser.1.9.3.15/readme.txt
+    - SwampThing/packages/CommandLineParser.1.9.3.15/lib/CommandLine.XML
+    - SwampThing/packages/CommandLineParser.1.9.3.15/lib/CommandLine.dll
   UrbanBishop:
     author: Ruben Boonen (FuzzySecurity)
     commit: 1d1f0ab6d176083aa8ddd755766642667373a0f0
@@ -50,8 +42,8 @@ sources:
     license: BSD-3-Clause
     repo: https://github.com/FuzzySecurity/Sharp-Suite
     differs:
-      - DesertNut/ColorfulShim.cs
-      - DesertNut/DesertNut.csproj
+    - DesertNut/ColorfulShim.cs
+    - DesertNut/DesertNut.csproj
     excluded: []
   WindfarmDynamite:
     author: Ruben Boonen (FuzzySecurity)
@@ -60,8 +52,8 @@ sources:
     license: BSD-3-Clause
     repo: https://github.com/FuzzySecurity/Sharp-Suite
     differs:
-      - WindfarmDynamite/ColorfulShim.cs
-      - WindfarmDynamite/WindfarmDynamite.csproj
+    - WindfarmDynamite/ColorfulShim.cs
+    - WindfarmDynamite/WindfarmDynamite.csproj
     excluded: []
   StandIn:
     author: Rasta Mouse / Ruben Boonen (FuzzySecurity)
@@ -72,10 +64,11 @@ sources:
     differs: []
     excluded: []
   CommandLineShim:
-    author: BC Security (shim for CommandLineParser v1.9)
-    commit: n/a
+    author: Giacomo Stelluti Scala (commandlineparser/commandline)
+    commit: 1e3607b97af6141743edb3c434c06d5b492f6fb3
     path: ''
     license: MIT
-    repo: n/a
-    differs: []
+    repo: https://github.com/commandlineparser/commandline
+    differs:
+    - CommandLineShim.cs
     excluded: []
