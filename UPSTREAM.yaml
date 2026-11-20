@@ -71,3 +71,11 @@ sources:
     repo: https://github.com/FuzzySecurity/StandIn
     differs: []
     excluded: []
+  CommandLineShim:
+    author: BC Security (shim for CommandLineParser v1.9)
+    commit: n/a
+    path: ''
+    license: MIT
+    repo: n/a
+    differs: []
+    excluded: []
