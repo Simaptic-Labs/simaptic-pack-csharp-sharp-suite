@@ -5,4 +5,16 @@ All notable changes to `empire-pack-csharp-sharp-suite` are documented here, in 
 [semver](https://semver.org): patch for a module fix, minor for a new module or
 option, major for a removed or renamed module or a removed option.
 
-## [Unreleased]
+## [1.0.0]
+
+### Added
+
+- Initial release: four `csharp-sharp-suite` modules ported from
+  FuzzySecurity Sharp-Suite upstream commit
+  [`1d1f0ab`](https://github.com/FuzzySecurity/Sharp-Suite/tree/1d1f0ab6d176083aa8ddd755766642667373a0f0):
+  - `csharp/management/SwampThing` — PEB `CommandLine` spoof.
+  - `csharp/management/UrbanBishop` — APC shared-section shellcode injection.
+  - `csharp/management/DesertNut` — PROPagate window-subclass injection.
+  - `csharp/management/WindfarmDynamite` — WNF callback-pointer shellcode injection.
+  Library source ships in the pack under `pack/module_source/csharp/` and is
+  compiled against in CI.

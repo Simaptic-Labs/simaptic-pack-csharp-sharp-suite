@@ -20,4 +20,10 @@ Every vendored source under `pack/module_source/csharp/<tool>/` is pinned to an 
 [`UPSTREAM.yaml`](UPSTREAM.yaml). CI rebuilds each module from that pinned source.
 
 <!-- sources:start -->
+| Source | Upstream | Commit | License |
+|---|---|---|---|
+| `pack/module_source/csharp/DesertNut` | [FuzzySecurity/Sharp-Suite](https://github.com/FuzzySecurity/Sharp-Suite) | [`1d1f0ab`](https://github.com/FuzzySecurity/Sharp-Suite/tree/1d1f0ab6d176083aa8ddd755766642667373a0f0) | BSD-3-Clause |
+| `pack/module_source/csharp/SwampThing` | [FuzzySecurity/Sharp-Suite](https://github.com/FuzzySecurity/Sharp-Suite) | [`1d1f0ab`](https://github.com/FuzzySecurity/Sharp-Suite/tree/1d1f0ab6d176083aa8ddd755766642667373a0f0) | BSD-3-Clause |
+| `pack/module_source/csharp/UrbanBishop` | [FuzzySecurity/Sharp-Suite](https://github.com/FuzzySecurity/Sharp-Suite) | [`1d1f0ab`](https://github.com/FuzzySecurity/Sharp-Suite/tree/1d1f0ab6d176083aa8ddd755766642667373a0f0) | BSD-3-Clause |
+| `pack/module_source/csharp/WindfarmDynamite` | [FuzzySecurity/Sharp-Suite](https://github.com/FuzzySecurity/Sharp-Suite) | [`1d1f0ab`](https://github.com/FuzzySecurity/Sharp-Suite/tree/1d1f0ab6d176083aa8ddd755766642667373a0f0) | BSD-3-Clause |
 <!-- sources:end -->
