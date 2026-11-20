@@ -97,6 +97,7 @@ namespace WindfarmDynamite
             if (ProcId == 0)
             {
                 Console.WriteLine("[!] Unable to find explorer process..", Color.Red);
+                return;
             }
 
             // Validate the process ID
